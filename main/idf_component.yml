@@ -1,0 +1,11 @@
+## Targeting ESP-IDF 5.5.3 (matches factory_demo / esp_h264 1.0.x baseline).
+dependencies:
+  idf:
+    version: ">=5.5.3"
+
+  espressif/esp_video:
+    version: "^0.9.0"
+
+  # Pin to the same esp_h264 the factory_demo uses — known good with IDF 5.5.
+  espressif/esp_h264:
+    version: "==1.0.3"

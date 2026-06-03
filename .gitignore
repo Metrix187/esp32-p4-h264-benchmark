@@ -1,0 +1,29 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+# Local logs
+*.log
+serial_out.log
+
+# Local helper scripts (paths are user-specific)
+build_flash.bat
+build_flash_incr.bat
+flash_only.bat
+erase_flash.bat
+monitor.bat
+read_serial.py
+read_long.py
+read_dtr.py
+probe_all.py
+reset_and_read.py
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
